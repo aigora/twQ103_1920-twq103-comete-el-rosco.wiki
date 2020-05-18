@@ -2,6 +2,8 @@
 ![](https://raw.githubusercontent.com/aigora/twQ103_1920-twq103-comete-el-rosco/master/t%C3%ADtulo.jpg)
 Aquí explicaremos como funciona nuestro juego. 
 Consiste en una serie de 26 preguntas cada una de ellas correspondiente a una letra del abecedario. Con este juego podrás poner en práctica tus conocimientos básicos. 
+### Logo
+![](https://raw.githubusercontent.com/aigora/twQ103_1920-twq103-comete-el-rosco/master/logo.png)
 
 ## Diagrama de flujo 
 Nuestro juego funciona de la siguiente manera:
@@ -28,3 +30,25 @@ En esta opción el jugador podrá crear un nuevo usuario y una nueva contraseña
 
 ## Salir del Juego
 Si el jugador selecciona esta opción el juego terminará de inmediato. 
+
+## Instrucciones 
+Para pasar de pregunta se debe introducir "pasa". Las respuestas deben escribirse siempre en minúscula. Y en el caso de que la palabra contenga tildes, estas se omitirán.
+
+![](https://raw.githubusercontent.com/aigora/twQ103_1920-twq103-comete-el-rosco/master/intrucciones.jpg)
+
+## Preguntas 
+Una vez leídas las instrucciones comienza el juego. irán apareciendo diferentes preguntas en orden alfabético y el jugador deberá responderlas. 
+Por cada pregunta respondida correctamente se sumará un punto a la puntuación final. Las preguntas respondidas incorrectamente o pasadas no se contabilizarán.
+### Respuesta correcta
+![](https://raw.githubusercontent.com/aigora/twQ103_1920-twq103-comete-el-rosco/master/respuesta%20correcta.jpg)
+
+### Respuesta incorrecta
+![](https://raw.githubusercontent.com/aigora/twQ103_1920-twq103-comete-el-rosco/master/respuesta%20incorrecta.jpg)
+
+### Pasar pegunta
+![](https://raw.githubusercontent.com/aigora/twQ103_1920-twq103-comete-el-rosco/master/pasa.jpg)
+
+## Final
+Al terminar de contestar todas las preguntas se sumará la puntuación total del jugador y saldrá por pantalla. Además aparecerá la puntuación máxima hasta el momento. 
+
+![](https://raw.githubusercontent.com/aigora/twQ103_1920-twq103-comete-el-rosco/master/final.jpg)
