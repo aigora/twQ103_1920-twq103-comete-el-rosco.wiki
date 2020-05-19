@@ -15,15 +15,22 @@ Como hemos visto en el diagrama , el juego comienza con un menú que consta de 3
 2. Registrarse (2)
 3. Salir del juego(3) 
 
-`printf("  ELIGE UNA OPCION:\n");
-printf("  ----------------\n");
-printf("     INICIO SESION    ('1')\n");
-printf("     REGISTRARSE      ('2')\n");
-printf("     SALIR            ('3')\n");
-scanf("%d", &opcion1);
-switch (opcion1) {`
+Esta parte del código se encuentra en la función `Menu();` donde hemos puesto un bucle `do{}while()` para que cuando se escriba una opción incorrecta se vuelva a generar la pregunta:
 
-Hemos decidido utilizar el condicional `switch (opcion1) {` para llevar a cabo las tres funcionalidades requeridas (case1: inicio de sesión/ case2: registrarse/ case3: salir del juego).
+`int Menu() {
+	int opcion1;
+	do{
+		printf("  ELIGE UNA OPCION:\n");
+		printf("  ----------------\n");
+		printf("     INICIO SESION    ('1')\n");
+		printf("     REGISTRARSE      ('2')\n");
+		printf("     SALIR            ('3')\n");
+		scanf("%d", &opcion1);	
+	}while(opcion1 != 1&&opcion1 != 2&&opcion1 != 3);
+	return opcion1;	
+}`
+
+Hemos decidido utilizar el condicional `switch (opcionMenu) {` para llevar a cabo las tres funcionalidades requeridas (case1: inicio de sesión/ case2: registrarse/ case3: salir del juego).
 
 ![](https://raw.githubusercontent.com/aigora/twQ103_1920-twq103-comete-el-rosco/master/menu.jpg)
 
