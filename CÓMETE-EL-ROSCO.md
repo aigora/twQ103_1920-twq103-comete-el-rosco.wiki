@@ -50,7 +50,7 @@ Se le pedirá el nombre de usuario y la contraseña, de tal manera que si alguno
  ![](https://raw.githubusercontent.com/aigora/twQ103_1920-twq103-comete-el-rosco/master/ini%20sesion.jpg)
 
 ###   Registro 
-En esta opción el jugador podrá crear un nuevo usuario y una nueva contraseña, estos datos serán guardados en el fichero para su posterior uso. 
+En esta opción el jugador podrá crear un nuevo usuario y una nueva contraseña que debe estar compuesta por letras, estos datos serán guardados en el fichero para su posterior uso. 
 
 `case 2:
 			printf("        REGISTRARSE:\n");
