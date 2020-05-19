@@ -1,18 +1,24 @@
-# Bienvenido a Comete el Rosco 
+# Bienvenido a Cómete el Rosco 
+
+![](https://raw.githubusercontent.com/aigora/twQ103_1920-twq103-comete-el-rosco/master/t%C3%ADtulo.jpg)
 
 Aquí explicaremos como funciona nuestro juego. 
 Consiste en una serie de 26 preguntas cada una de ellas correspondiente a una letra del abecedario. Con este juego podrás poner en práctica tus conocimientos básicos. 
+
 ### Logo
 
+![](https://raw.githubusercontent.com/aigora/twQ103_1920-twq103-comete-el-rosco/master/logo.png)
 
 ## Diagrama de flujo 
 Nuestro juego funciona de la siguiente manera:
+
+![](https://raw.githubusercontent.com/aigora/twQ103_1920-twq103-comete-el-rosco/master/c%C3%B3mete-el-rosco.png)
 
 ## Menú
 Como hemos visto en el diagrama , el juego comienza con un menú que consta de 3 opciones: 
 1. Iniciar sesión (1)
 2. Registrarse (2)
-3. Salir del juego(3) 
+3. Salir del juego (3) 
 
 Esta parte del código se encuentra en la función `Menu();` donde hemos puesto un bucle `do{}while()` para que cuando se escriba una opción incorrecta se vuelva a generar la pregunta:
 
@@ -67,6 +73,7 @@ Si el jugador selecciona esta opción el juego terminará de inmediato.
 ## Instrucciones 
 Para pasar de pregunta se debe introducir "pasa". Las respuestas deben escribirse siempre en minúscula. Y en el caso de que la palabra contenga tildes, estas se omitirán.
 
+![](https://raw.githubusercontent.com/aigora/twQ103_1920-twq103-comete-el-rosco/master/intrucciones.jpg)
 
 ## Preguntas 
 Una vez leídas las instrucciones comienza el juego. irán apareciendo diferentes preguntas en orden alfabético y el jugador deberá responderlas. 
@@ -87,11 +94,11 @@ if(strcmp(resultadoA, respuesta)==0) {
 }`
 
 ### Respuesta correcta
-
+![](https://raw.githubusercontent.com/aigora/twQ103_1920-twq103-comete-el-rosco/master/respuesta%20correcta.jpg)
 ### Respuesta incorrecta
-
+![](https://raw.githubusercontent.com/aigora/twQ103_1920-twq103-comete-el-rosco/master/respuesta%20incorrecta.jpg)
 ### Pasar pegunta
-
+![](https://raw.githubusercontent.com/aigora/twQ103_1920-twq103-comete-el-rosco/master/pasa.jpg)
 ## Final
 Al terminar de contestar todas las preguntas se sumará la puntuación total del jugador y saldrá por pantalla. Además aparecerá la puntuación máxima hasta el momento. 
 Para encontrar la puntuación más alta de las que tenemos guardadas en el fichero hemos utilizado un bucle `for (j=1; j<contador; j++) {` de esta forma el concursante podrá saber si ha superado al resto de contrincantes o no.
@@ -103,10 +110,12 @@ Para encontrar la puntuación más alta de las que tenemos guardadas en el fiche
 		 }
 	 }`
 
-
+![](https://raw.githubusercontent.com/aigora/twQ103_1920-twq103-comete-el-rosco/master/final.jpg)
 ## Fichero
 Por último el programa imprimirá todos los datos que se han introducido (usuario, contraseña, puntuación) en un fichero que llamará: usuarios.txt.
 Para llevar a cabo este código hemos creado la función: 
+
 `void Cfichero(struct Tusuario vectorUsuario[], struct Tusuario usuarioNuevo, int contador, int puntuacion);
 `
 
+![](https://raw.githubusercontent.com/aigora/twQ103_1920-twq103-comete-el-rosco/master/caps%20pantalla/fichero.jpg)
